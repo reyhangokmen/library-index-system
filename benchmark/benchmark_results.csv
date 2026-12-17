@@ -1,0 +1,19 @@
+scale,operation,ms,memory_bytes,notes
+10000,build,280,89830280,load+index+save
+10000,search_author_hit,2,11282496,Arthur Conan Doyle
+10000,search_title_hit,1,11283056,Dracula
+10000,search_genre_hit,4,11283680,Fantasy
+10000,search_author_miss,0,11284312,empty
+10000,read_by_id,0,11286024,id=5000
+10000,insert,0,11288968,new record
+10000,update,0,11289880,id=10001
+10000,delete,0,11290672,id=10001
+100000,build,13564,47275128,load+index+save
+100000,search_author_hit,8,18830432,Arthur Conan Doyle
+100000,search_title_hit,8,18830432,Dracula
+100000,search_genre_hit,25,18830432,Fantasy
+100000,search_author_miss,0,18830432,empty
+100000,read_by_id,0,18830432,id=50000
+100000,insert,0,18830816,new record
+100000,update,0,18831000,id=100001
+100000,delete,0,18830952,id=100001

@@ -1,0 +1,41 @@
+# --- Cursor / editor (repoya GIRMESIN) ---
+.cursor/
+.cursorrules
+.cursorignore
+*.mdc
+
+# VS Code (istege bagli)
+.vscode/
+
+# --- Derleme ciktisi ---
+out/
+*.class
+
+# --- Uretilen veri / indeks (bench.bat veya build ile yeniden olusur) ---
+data/
+benchmark/scale_*/
+*.bin
+*.idx
+*.hash
+
+# benchmark CSV rapor icin repoda KALSIN:
+!benchmark/
+!benchmark/benchmark_results.csv
+
+# --- Veri seti cok buyuk: GitHub'a atma, yerel kopyala ---
+books_dataset.txt
+../books_dataset.txt
+
+# --- Gecici / log ---
+bench_log.txt
+sources.txt
+_extracted_weeks.txt
+*.log
+
+# --- Teslim zip (Classroom icin ayri) ---
+*.zip
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
+.DS_Store
